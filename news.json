@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-17T14:26:02+00:00",
+  "updated": "2026-12-17T19:44:22+00:00",
   "items": [
+    {
+      "type": "video",
+      "id": "7bpmbipydWE",
+      "title": "Incredibox | Get Lucky | Official Nonplay",
+      "date": "2026-12-17T19:00:01+00:00",
+      "url": "https://www.youtube.com/watch?v=7bpmbipydWE",
+      "thumb": "https://i.ytimg.com/vi/7bpmbipydWE/hqdefault.jpg",
+      "views": 49,
+      "short": false
+    },
     {
       "type": "video",
       "id": "pIS30ByZvAU",
@@ -8,7 +18,7 @@
       "date": "2026-11-25T22:48:25+00:00",
       "url": "https://www.youtube.com/shorts/pIS30ByZvAU",
       "thumb": "https://i.ytimg.com/vi/pIS30ByZvAU/hqdefault.jpg",
-      "views": 915,
+      "views": 916,
       "short": true
     },
     {
@@ -18,7 +28,7 @@
       "date": "2026-11-06T09:26:20+00:00",
       "url": "https://www.youtube.com/shorts/rP22KV9hJOo",
       "thumb": "https://i.ytimg.com/vi/rP22KV9hJOo/hqdefault.jpg",
-      "views": 2146,
+      "views": 2147,
       "short": true
     },
     {
@@ -28,7 +38,7 @@
       "date": "2026-10-10T11:57:49+00:00",
       "url": "https://www.youtube.com/shorts/uouBWo7XMLI",
       "thumb": "https://i.ytimg.com/vi/uouBWo7XMLI/hqdefault.jpg",
-      "views": 1662,
+      "views": 1663,
       "short": true
     },
     {
@@ -38,7 +48,7 @@
       "date": "2026-09-27T15:18:32+00:00",
       "url": "https://www.youtube.com/shorts/dSK09DO8AX0",
       "thumb": "https://i.ytimg.com/vi/dSK09DO8AX0/hqdefault.jpg",
-      "views": 3851,
+      "views": 3861,
       "short": true
     },
     {
@@ -48,24 +58,14 @@
       "date": "2026-09-20T17:53:45+00:00",
       "url": "https://www.youtube.com/shorts/NtF5F61L6cQ",
       "thumb": "https://i.ytimg.com/vi/NtF5F61L6cQ/hqdefault.jpg",
-      "views": 2547,
+      "views": 2549,
       "short": true
-    },
-    {
-      "type": "video",
-      "id": "tpiZdoZ9Y7k",
-      "title": "Dance With Me | Incredibox Animation",
-      "date": "2026-07-31T18:21:27+00:00",
-      "url": "https://www.youtube.com/watch?v=tpiZdoZ9Y7k",
-      "thumb": "https://i.ytimg.com/vi/tpiZdoZ9Y7k/hqdefault.jpg",
-      "views": 6439,
-      "short": false
     }
   ],
   "stats": {
     "subscribers": 383,
-    "views": 72603,
-    "videos": 16
+    "views": 72771,
+    "videos": 17
   },
   "teasers": {
     "happy-with-you": [
