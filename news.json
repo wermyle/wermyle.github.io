@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T20:02:59+00:00",
+  "updated": "2026-12-20T23:32:32+00:00",
   "items": [
     {
       "type": "video",
@@ -8,7 +8,7 @@
       "date": "2026-12-17T19:00:01+00:00",
       "url": "https://www.youtube.com/watch?v=7bpmbipydWE",
       "thumb": "https://i.ytimg.com/vi/7bpmbipydWE/hqdefault.jpg",
-      "views": 1012,
+      "views": 1056,
       "short": false
     },
     {
@@ -18,7 +18,7 @@
       "date": "2026-11-25T22:48:25+00:00",
       "url": "https://www.youtube.com/shorts/pIS30ByZvAU",
       "thumb": "https://i.ytimg.com/vi/pIS30ByZvAU/hqdefault.jpg",
-      "views": 1014,
+      "views": 1025,
       "short": true
     },
     {
@@ -28,7 +28,7 @@
       "date": "2026-11-06T09:26:20+00:00",
       "url": "https://www.youtube.com/shorts/rP22KV9hJOo",
       "thumb": "https://i.ytimg.com/vi/rP22KV9hJOo/hqdefault.jpg",
-      "views": 2258,
+      "views": 2267,
       "short": true
     },
     {
@@ -38,7 +38,7 @@
       "date": "2026-10-10T11:57:49+00:00",
       "url": "https://www.youtube.com/shorts/uouBWo7XMLI",
       "thumb": "https://i.ytimg.com/vi/uouBWo7XMLI/hqdefault.jpg",
-      "views": 1712,
+      "views": 1716,
       "short": true
     },
     {
@@ -48,7 +48,7 @@
       "date": "2026-09-27T15:18:32+00:00",
       "url": "https://www.youtube.com/shorts/dSK09DO8AX0",
       "thumb": "https://i.ytimg.com/vi/dSK09DO8AX0/hqdefault.jpg",
-      "views": 4096,
+      "views": 4101,
       "short": true
     },
     {
@@ -63,7 +63,7 @@
     }
   ],
   "stats": {
-    "subscribers": 387,
+    "subscribers": 388,
     "views": 75307,
     "videos": 17
   },
